@@ -1,23 +1,91 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>FleetManager</title>
-  <meta name="description" content="Interessenten, Probefahrt-Warteschlange und Fahrzeuge für Messen und Probefahrt-Tage – läuft offline auf diesem Gerät.">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="FleetManager">
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="icon" href="./icons/favicon.png">
-  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="./style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FleetManager – Download</title>
+<meta name="description" content="FleetManager von oifach.digital: die Stand-App für Probefahrten und Kundenerfassung auf Messen. Download für Windows, macOS und Linux.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="app"><main class="page center"><p class="muted">Lade …</p></main></div>
-<noscript><main class="page center"><p>Diese App braucht JavaScript.</p></main></noscript>
-<script type="module" src="./js/main.js"></script>
+<header class="top">
+  <div class="wrap bar">
+    <img src="icons/oifach-logo.svg" alt="oifach.digital">
+    <nav aria-label="Seitenbereiche"><a href="#anleitung">Anleitung</a></nav>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div class="brand">
+        <img src="icons/icon-512.png" alt="" width="56" height="56">
+        <h1>FleetManager</h1>
+      </div>
+      <p class="lead">Die Stand-App für Automarken-Vertreter auf Messen und Probefahrt-Tagen: Kunden erfassen, Probefahrten in der Warteschlange aufrufen, Fahrzeuge und Schäden im Blick behalten, Interessenten auswerten und das Übergabeprotokoll als PDF erstellen. Mehrere Geräte arbeiten am Stand gemeinsam.</p>
+    </div>
+  </div>
+
+  <section aria-labelledby="downloads">
+    <div class="wrap">
+      <h2 id="downloads">Download</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Windows</h3>
+          <p class="type">Zip-Archiv, 64 Bit</p>
+          <p>Zip entpacken und <span class="path">fleetmanager.exe</span> starten. Der Bau ist nicht signiert: Wählen Sie bei der SmartScreen-Meldung „Weitere Informationen“ und dann „Trotzdem ausführen“.</p>
+          <a class="btn" href="https://github.com/abduyild/fleetmanager-app/releases/latest/download/FleetManager-windows-x64.zip">Für Windows herunterladen</a>
+        </article>
+        <article class="card">
+          <h3>macOS</h3>
+          <p class="type">Zip-Archiv</p>
+          <p>Zip öffnen und „FleetManager“ in „Programme“ ziehen. Beim ersten Start blockiert macOS die App, weil sie nicht signiert ist. Öffnen Sie dann Systemeinstellungen, Datenschutz &amp; Sicherheit und wählen Sie „Dennoch öffnen“.</p>
+          <a class="btn" href="https://github.com/abduyild/fleetmanager-app/releases/latest/download/FleetManager-macos.zip">Für macOS herunterladen</a>
+        </article>
+        <article class="card">
+          <h3>Linux</h3>
+          <p class="type">tar.gz-Archiv, x64</p>
+          <p>Archiv entpacken und <span class="path">fleetmanager</span> starten.</p>
+          <a class="btn" href="https://github.com/abduyild/fleetmanager-app/releases/latest/download/FleetManager-linux-x64.tar.gz">Für Linux herunterladen</a>
+        </article>
+        <article class="card soon">
+          <h3>Android</h3>
+          <p class="type">Tablet und Handy</p>
+          <p>Die Android-App folgt in Kürze.</p>
+        </article>
+      </div>
+      <p class="more"><a href="https://github.com/abduyild/fleetmanager-app/releases">Alle Versionen</a></p>
+    </div>
+  </section>
+
+  <section id="anleitung" aria-labelledby="anleitung-titel">
+    <div class="wrap">
+      <h2 id="anleitung-titel">Anleitung</h2>
+      <ol class="steps">
+        <li>
+          <h3>Herunterladen und starten</h3>
+          <p>Laden Sie die Datei für Ihr Betriebssystem herunter und starten Sie die App wie oben beschrieben.</p>
+        </li>
+        <li>
+          <h3>Aktivieren</h3>
+          <p>Beim ersten Start zeigt die App die Gerätekennung des Geräts. Senden Sie diese Kennung an den Anbieter und geben Sie den Code ein, den Sie zurückerhalten.</p>
+        </li>
+        <li>
+          <h3>Am Stand gemeinsam arbeiten</h3>
+          <p>Auf dem Laptop: <span class="path">Zusammenarbeit</span>, <span class="path">Lokaler Server</span>, „Dieser Rechner ist der Stand-Laptop“, dann „Server starten“.</p>
+          <p>Auf Tablet und Handy: <span class="path">Zusammenarbeit</span>, <span class="path">Lokaler Server</span>, dort die auf dem Laptop angezeigte Adresse eingeben. Alle Geräte müssen im selben WLAN sein.</p>
+        </li>
+        <li>
+          <h3>Server im Netz</h3>
+          <p>Fügen Sie den Einladungslink, den Sie vom Anbieter erhalten, in der App unter <span class="path">Zusammenarbeit</span>, <span class="path">Server im Netz</span> ein.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap"><img src="icons/oifach-logo.svg" alt="oifach.digital"></div>
+</footer>
 </body>
 </html>
